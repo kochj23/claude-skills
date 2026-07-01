@@ -4,6 +4,11 @@ A collection of custom skills for [Claude Code](https://docs.anthropic.com/en/do
 
 ## Skills
 
+| Skill | Command | What it does |
+|-------|---------|--------------|
+| [make-it-rain](skills/make-it-rain/SKILL.md) | `/make-it-rain` | Celebration/hype skill — a short victory lap over what the session accomplished. |
+| [post-dev](skills/post-dev/SKILL.md) | `/post-dev` | Post-development quality gate — parallel code review, refactor scan, doc updates, and test verification. |
+
 ### `/make-it-rain`
 
 A celebration skill. When you've crushed a coding session, run `/make-it-rain` and Claude will reflect on what was accomplished and hype up the work with a short, punchy victory lap.
@@ -39,6 +44,24 @@ Once installed, invoke skills by typing their name as a slash command in Claude 
 /make-it-rain
 /post-dev
 ```
+
+## Contributing
+
+New skills are welcome. Each skill lives in its own directory under `skills/`
+with a `SKILL.md` file:
+
+```
+skills/
+  your-skill/SKILL.md
+```
+
+`SKILL.md` starts with YAML frontmatter (at minimum a `description`; optionally
+`name` and `disable-model-invocation`) followed by the skill instructions in
+markdown. See the existing [make-it-rain](skills/make-it-rain/SKILL.md) and
+[post-dev](skills/post-dev/SKILL.md) skills for reference.
+
+When adding a skill, please also add a row to the [Skills](#skills) table above
+so it stays discoverable.
 
 ## License
 
