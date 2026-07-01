@@ -42,4 +42,4 @@ Once installed, invoke skills by typing their name as a slash command in Claude 
 
 ## License
 
-MIT
+Released under the [MIT License](LICENSE).
